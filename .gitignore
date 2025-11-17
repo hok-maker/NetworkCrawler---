@@ -1,0 +1,48 @@
+# Node.js
+node_modules/
+npm-debug.log*
+package-lock.json
+
+# 环境配置
+.env
+.env.local
+.env.*.local
+
+# 日志文件
+logs/
+*.log
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 会话文件（包含登录凭证）
+session_*.txt
+gramjs-session.txt
+*.session
+
+# 账号文件（包含敏感信息）
+accounts.txt
+
+# 爬虫进度文件（已废弃）
+progress_crawler_*.json
+
+# 限流历史导出
+floodwait_history_*.csv
+
+# 优质源频道列表
+quality_sources.txt
+
+# 导出文件
+exports/*.txt
+!exports/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# PM2
+.pm2
+
